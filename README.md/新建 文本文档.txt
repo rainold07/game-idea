@@ -1,0 +1,20 @@
+# Escape the Facility
+
+## Game Pitch
+
+Escape the Facility is a first-person horror and puzzle game. The player wakes up inside an abandoned research facility and must find a way to escape. Players must explore rooms, collect items, solve puzzles, and avoid enemies to survive.
+
+## Main Features
+
+- **Player Movement:** Players can walk, run, jump, and explore the facility.
+- **Inventory System:** Players can collect keys, batteries, and useful items.
+- **Puzzle System:** Players must solve puzzles to unlock doors and access new areas.
+- **Enemy AI:** Enemies patrol the facility and chase the player when detected.
+- **Flashlight System:** Players use a flashlight to explore dark rooms while managing battery power.
+
+## Game Information
+
+- Game Engine: Unity
+- Platform: PC
+- Genre: Horror, Survival, and Puzzle
+- Game Mode: Single-player
